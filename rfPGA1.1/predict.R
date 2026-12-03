@@ -1,0 +1,12 @@
+script <- sub("^--file=", "", grep("^--file=", commandArgs(), value = TRUE)[1])
+here <- dirname(normalizePath(script))
+source(file.path(here, "model.R"))
+args <- commandArgs(trailingOnly = TRUE)
+if (length(args) != 2L || file.exists(args[2])) stop("Usage: Rscript predict.R INPUT.csv NEW_OUTPUT.csv")
+load_rf_ranger()
+d <- read.csv(args[1], check.names = FALSE, na.strings = c("", "NA"))
+x <- encode_inputs(d)
+m <- readRDS(file.path(here, "rfPGA1.1_FULL.rds"))
+d$rupture_distances_used <- x$rupture_distances_used
+d$predicted_PGA_pctg <- predict_rf_pga(m, x)
+write.csv(d, args[2], row.names = FALSE, na = "")

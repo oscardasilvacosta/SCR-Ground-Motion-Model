@@ -1,5 +1,13 @@
 # Changelog
 
+## rfPGA1.1 - 2026-12-03
+
+- Added the fitted rfPGA1.1 prediction model and a standalone inference workflow.
+- Documented maximum-horizontal PGA, the paired finite-fault distance inputs,
+  and the treatment of unavailable distances.
+- Added aggregate evaluation results with native-component GMPE comparisons.
+- Preserved the earlier XGB2.9G release and excluded private recording data.
+
 ## XGB2.9G - 2026-11-02
 
 - Replaced the XGB2.2G main-branch workflow with the adopted nine-predictor XGB2.9G configuration.

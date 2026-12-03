@@ -1,4 +1,14 @@
-# XGB2.9G: SCR Ground-Motion Model
+# SCR Ground-Motion Model
+
+**Current model: [rfPGA1.1](rfPGA1.1/README.md).** rfPGA1.1 predicts the larger
+of the two recorded horizontal component PGAs (%g). The fitted inference model,
+input example, evaluation summaries, and paired rupture-distance instructions
+are in the rfPGA1.1 release folder.
+
+## Earlier Release: XGB2.9G
+
+The material below documents XGB2.9G, which predicts RotD100 PGA. Its inputs,
+outputs, comparisons, and archive are separate from rfPGA1.1.
 
 Research code, fitted inference models and selected manuscript results for
 **XGB2.9G**, an XGBoost model predicting raw **RotD100 peak ground acceleration
