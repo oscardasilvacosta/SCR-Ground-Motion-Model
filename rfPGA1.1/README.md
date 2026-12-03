@@ -32,8 +32,7 @@ Run `Rscript rfPGA1.1/test_prediction.R` for an installation check.
 | `Rrup_km`, `Rjb_km` | Shortest distance to the finite rupture and shortest horizontal distance to its surface projection (km). Supply both or leave both blank. |
 
 The point-source hypocentral distance convention is `sqrt(Re^2 + depth^2)`,
-with great-circle `Re` and Earth radius 6,371.0088 km. The static inputs in the
-earlier XGB2.9G directories do not by themselves define an rfPGA1.1 event.
+with great-circle `Re` and Earth radius 6,371.0088 km.
 
 ## Finite-Fault Distance Inputs
 
@@ -87,7 +86,6 @@ minimum node size 5, and maximum depth 16. The exact processed ESM/IPMA
 database, observation-level forecasts, and third-party figures are not
 distributed in this release. The upstream ESM flatfile has
 [DOI 10.13127/esm/flatfile.1.0](https://doi.org/10.13127/esm/flatfile.1.0).
-The older Zenodo link in this repository is not an rfPGA1.1 download.
 
 The observed magnitude range is Mw 4.5-7.6. Coverage is sparse in parts of
 the joint predictor space even within these limits. This is a research model,

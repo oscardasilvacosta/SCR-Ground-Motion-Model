@@ -8,4 +8,3 @@
 *.rds binary
 *.png binary
 *.xlsx binary
-config/R_sessionInfo.txt -whitespace
