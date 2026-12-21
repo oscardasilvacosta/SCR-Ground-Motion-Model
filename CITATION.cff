@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Please cite this version of the research software and the associated manuscript when available."
+message: "If you use rfPGA1.1 in your research, please cite the published article below."
 type: software
 title: "rfPGA1.1: SCR Ground-Motion Model for Maximum Horizontal PGA"
 authors:
@@ -11,3 +11,20 @@ repository-code: "https://github.com/oscardasilvacosta/SCR-Ground-Motion-Model"
 url: "https://github.com/oscardasilvacosta/SCR-Ground-Motion-Model"
 license: MIT
 abstract: "Research implementation of rfPGA1.1, a random forest that predicts the larger of the two recorded horizontal component PGAs. The source-code licence does not grant rights to redistribute third-party training or geospatial data."
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "da Silva Costa"
+      given-names: "Óscar"
+    - family-names: "Menezes"
+      given-names: "Raquel"
+    - family-names: "Silva"
+      given-names: "António"
+    - family-names: "Reis"
+      given-names: "Paula Marinho"
+  title: "Machine-Learning-Based Urban Seismic Shaking Scenarios for Disaster Preparedness in Stable Continental Regions: Application to Lisbon City"
+  journal: "International Journal of Disaster Risk Reduction"
+  year: 2027
+  volume: 148
+  start: 106624  # Article number in place of page range.
+  doi: "10.1016/j.ijdrr.2026.106624"

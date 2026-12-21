@@ -18,3 +18,13 @@ Rscript rfPGA1.1/predict.R rfPGA1.1/example_inputs.csv rfPGA1.1_example_predicti
 
 The MIT licence covers the repository's source code and software documentation.
 It does not grant rights to redistribute the underlying ESM or IPMA recordings.
+
+## Citation
+
+If you use rfPGA1.1 in your research, please cite the published article.
+
+da Silva Costa, Ó., Menezes, R., Silva, A., & Reis, P. M. (2027).
+Machine-learning-based urban seismic shaking scenarios for disaster preparedness
+in stable continental regions: Application to Lisbon city.
+*International Journal of Disaster Risk Reduction, 148*, 106624.
+[https://doi.org/10.1016/j.ijdrr.2026.106624](https://doi.org/10.1016/j.ijdrr.2026.106624)
